@@ -89,3 +89,29 @@ You should see a Data Scientist-oriented profile and matching job listings.
 
 ## 9. Report outline
 Abstract; Introduction; Problem Statement; Literature Survey; Existing System; Proposed System; Requirements; Architecture; Dataset; Data Preprocessing; Algorithms; Implementation; Results and Evaluation; Security and Privacy; Limitations; Future Scope; Conclusion; References.
+
+# 🎯 AI-Powered Career Intelligence Platform
+
+An intelligent career recommendation system designed to help job seekers identify suitable career opportunities based on their resume, skills, and professional interests.
+
+### 🚀 Key Features
+- 📄 Resume Analysis (PDF and TXT)
+- 🧠 Automatic Skill Extraction
+- 🎯 Career Path Prediction
+- 💼 AI-Based Job Recommendations
+- 📊 Skill Gap Analysis
+- 📚 Personalized Learning Suggestions
+- 🗄️ SQLite Database for Analysis History
+- 📈 Interactive Streamlit Dashboard
+
+### 🛠️ Technologies Used
+- Python
+- Machine Learning
+- Natural Language Processing (NLP)
+- Scikit-learn
+- Pandas
+- Streamlit
+- SQLite
+
+### 🎯 Objective
+To build an intelligent career guidance platform that connects users' existing skills with suitable job opportunities and helps them identify the skills needed to achieve their career goals.
