@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.venv/
+career_platform.db
+.streamlit/secrets.toml
